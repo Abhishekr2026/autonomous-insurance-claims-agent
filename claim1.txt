@@ -1,0 +1,29 @@
+Policy Number: POL12345
+
+Policyholder Name: John Doe
+
+Effective Dates: 01/01/2025 - 31/12/2025
+
+Date: 12/05/2026
+
+Time: 10:30 AM
+
+Location: Bangalore
+
+Description: Minor accident while parking
+
+Claimant: John Doe
+
+Contact Details: 9876543210
+
+Asset Type: Car
+
+Asset ID: CAR987
+
+Estimated Damage: 15000
+
+Claim Type: Vehicle
+
+Attachments: Photos
+
+Initial Estimate: 15000
